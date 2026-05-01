@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(where py *)",
+      "Bash(py *)",
+      "WebFetch(domain:fred.stlouisfed.org)",
+      "Bash(curl *)",
+      "Read(//tmp/**)",
+      "Bash(pip install *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
