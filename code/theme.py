@@ -8,6 +8,7 @@ import matplotlib.pyplot as plt
 TEAL_DEEP = "#2A5D67"
 OCHRE_DUSTY = "#C4883A"
 GRAY_WARM = "#7A7267"
+GRAY_DARK = "#3D3934"
 OFF_WHITE = "#F5F0E8"
 
 FONT_DIR = Path(__file__).resolve().parent / "fonts"
@@ -43,9 +44,9 @@ def apply_theme():
         "axes.facecolor": OFF_WHITE,
         "axes.edgecolor": GRAY_WARM,
         "axes.linewidth": 0.6,
-        "axes.labelcolor": GRAY_WARM,
-        "xtick.color": GRAY_WARM,
-        "ytick.color": GRAY_WARM,
+        "axes.labelcolor": GRAY_DARK,
+        "xtick.color": GRAY_DARK,
+        "ytick.color": GRAY_DARK,
         "xtick.major.width": 0.5,
         "ytick.major.width": 0.5,
         "xtick.major.size": 3,
@@ -54,8 +55,8 @@ def apply_theme():
         "grid.alpha": 0.2,
         "grid.linewidth": 0.4,
         "font.family": "Inter",
-        "font.size": 10,
-        "text.color": GRAY_WARM,
+        "font.size": 12,
+        "text.color": GRAY_DARK,
         "legend.frameon": False,
-        "legend.fontsize": 9,
+        "legend.fontsize": 11,
     })

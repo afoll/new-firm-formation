@@ -19,9 +19,10 @@ def _save(fig: plt.Figure, name: str, width: int, height: int) -> Path:
     return path
 
 
-def render_all(landscape_fig: plt.Figure, square_fig: plt.Figure) -> dict[str, Path]:
+def render_set(landscape_fig, square_fig, prefix: str) -> dict[str, Path]:
+    """Render the three social/blog sizes for one figure pair."""
     return {
-        "blog_1600x900": _save(landscape_fig, "blog_1600x900", 1600, 900),
-        "twitter_landscape_1600x900": _save(landscape_fig, "twitter_landscape_1600x900", 1600, 900),
-        "twitter_square_1200x1200": _save(square_fig, "twitter_square_1200x1200", 1200, 1200),
+        f"{prefix}_blog_1600x900": _save(landscape_fig, f"{prefix}_blog_1600x900", 1600, 900),
+        f"{prefix}_twitter_landscape_1600x900": _save(landscape_fig, f"{prefix}_twitter_landscape_1600x900", 1600, 900),
+        f"{prefix}_twitter_square_1200x1200": _save(square_fig, f"{prefix}_twitter_square_1200x1200", 1200, 1200),
     }
